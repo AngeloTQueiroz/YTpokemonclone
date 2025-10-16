@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Clone YouTube</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer"/>
+        
+        <link rel="stylesheet" href="style.css">
+        <link rel="shortcut icon" href="imgs/isologoYoutube.png" type="image/x-icon">
+    </head>
+    <body>
+        <!-- HEADER -->
+        <header class="youtube-header">
+            <div class="header-left">
+                <a href="#" class="menu-icon"><i class="fa-solid fa-bars"></i></a>
+                
+                <a href="#" class="logo-link">
+                    <img src="./imgs/logoYoutube.png" alt="YouTube Home">
+                </a>
+            </div>
+
+            <div class="header-center">
+                <div class="search-container">
+                    <input type="text" placeholder="Pesquisar">
+                    <button class="search-button">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </button>
+                </div>
+
+                <div class="search-mic">
+                    <a href="#" class="mic">
+                        <i class="fa-solid fa-microphone"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="header-right">
+                <div class="action-plus">
+                    <a href="#">
+                        <i class="fa-solid fa-plus"></i>Criar
+                    </a>
+                </div>
+
+                <a href="#" class="action-icon" title="Criar">
+                    <i class="fa-regular fa-bell"></i>
+                </a>
+
+                <a href="#" class="profile-link">
+                    <img src="imgs/perfil.jpg" alt="Perfil">
+                </a>
+            </div>
+        </header>
+
+        <!-- SECTION - Filtros por assuntos -->
+         <section class="filters-youtube">
+            <div class="category-scroll-container">
+                <ul class="category-list">
+                    <li class="category-item active"><a href="#">Tudo</a></li>
+
+                    <li class="category-item"><a href="#">Músicas</a></li>
+
+                    <li class="category-item"><a href="#">Drama Coreano</a></li>
+
+                    <li class="category-item"><a href="#">Anime</a></li>
+
+                    <li class="category-item"><a href="#">Jogos</a></li>
+
+                    <li class="category-item"><a href="#">Mixes</a></li>
+
+                    <li class="category-item"><a href="#">Podcasts</a></li>
+
+                    <li class="category-item"><a href="#">Lista de reprodução</a></li>
+
+                    <li class="category-item"><a href="#">Quadrinhos</a></li>
+
+                    <li class="category-item"><a href="#">Eletropop</a></li>
+
+                    <li class="category-item"><a href="#">Ao vivo</a></li>
+
+                    <li class="category-item"><a href="#">Inteligência artificila</a></li>
+
+                    <li class="category-item"><a href="#">Banda sonora</a></li>
+
+                    <li class="category-item"><a href="#">Filmes</a></li>
+
+                    <li class="category-item"><a href="#">Jogo de ação e aventuras</a></li>
+                </ul>
+            </div>
+
+            <button class="scroll-button right-arrow">></button>
+         </section>
+
+        <!-- NAV -->
+        <nav>
+            <div class="menu-vertical">
+                <div class="menu-icons">
+                    <div class="icon">
+                        <a href="#"><i class="fa-solid fa-home"></i>Início</a>
+                    </div>
+
+                    <div class="icon">
+                        <a href="#"><img src="./imgs/iconeYTShorts.png" alt="YouTube shorts">Shorts</a>
+                    </div>
+
+                    <div class="icon">
+                        <a href="#"><img src="./imgs/iconeInscricoes.png" alt="Suas inscrições">Inscrições</a>
+                    </div>
+
+                    <div class="icon">
+                        <a href="#"><i class="fa-regular fa-user-circle"></i>Você</a>
+                    </div>
+
+                    <div class="icon">
+                        <a href="#"><i class="fas fa-download"></i>Downloads</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- SECTION - Card dos vídeos -->
+<!-- SECTION - Card dos vídeos -->
+<section class="video-grid-section">
+  <article class="video-card sponsored-card">
+    <a href="https://pokemon.com" class="thumbnail-link" target="_blank">
+      <img src="imgs/banner1.png" alt="Propaganda do Pokémon Center">
+    </a>
+
+    <div class="card-content">
+      <div class="card-details">
+        <h3 class="video-title">
+          <a href="https://pokemon.com" target="_blank">Loja Oficial Pokémon Center</a>
+        </h3>
+
+        <div class="video-metadata">
+          <span class="channel-name">'Patrocinado' · Pokémon</span>
+          <span class="views-time">1 Mi visualizações · há 2 semanas</span>
+        </div>
+
+        <div class="sponsored-actions">
+          <button class="action-button">Assistir</button>
+          <button class="action-button primary-button">Saiba mais</button>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="video-card">
+    <a href="#" class="thumbnail-link">
+      <img src="./imgs/banner2.png" alt="Vídeo Pokémon 1">
+      <span class="video-duration">12:34</span>
+    </a>
+
+    <div class="card-content">
+      <a href="#" class="channel-avatar">
+        <img src="./imgs/perfil.png" alt="Perfil Pokémon Trainer" class="perfil">
+      </a>
+
+      <div class="card-details">
+        <h3 class="video-title">
+          <a href="#">Pokémon 1: A Jornada Começa</a>
+        </h3>
+
+        <div class="video-metadata">
+          <a href="#" class="channel-name">Pokémon BR</a>
+          <span class="views-time">223 mil visualizações · há 5 horas</span>
+        </div>
+      </div>
+      <button class="more-options">
+        <i class="fa-solid fa-ellipsis-vertical"></i>
+      </button>
+    </div>
+  </article>
+
+  <article class="video-card">
+    <a href="#" class="thumbnail-link">
+      <img src="./imgs/banner3.png" alt="Vídeo Pokémon 2">
+      <span class="video-duration">18:20</span>
+    </a>
+
+    <div class="card-content">
+      <a href="#" class="channel-avatar">
+        <img src="./imgs/perfil.png" alt="Perfil Pokémon Trainer" class="perfil">
+      </a>
+
+      <div class="card-details">
+        <h3 class="video-title">
+          <a href="#">Pokémon 2: Mistério em Pewter City</a>
+        </h3>
+
+        <div class="video-metadata">
+          <a href="#" class="channel-name">Pokémon BR</a>
+          <span class="views-time">500 mil visualizações · há 8 horas</span>
+        </div>
+      </div>
+      <button class="more-options">
+        <i class="fa-solid fa-ellipsis-vertical"></i>
+      </button>
+    </div>
+  </article>
+
+  <article class="video-card">
+    <a href="#" class="thumbnail-link">
+      <img src="./imgs/banner5.png" alt="Vídeo Pokémon 3">
+      <span class="video-duration">16:47</span>
+    </a>
+
+    <div class="card-content">
+      <a href="#" class="channel-avatar">
+        <img src="./imgs/perfil.png" alt="Perfil Pokémon Trainer" class="perfil">
+      </a>
+
+      <div class="card-details">
+        <h3 class="video-title">
+          <a href="#">Pokémon 3: O Desafio do Ginásio de Cerulean</a>
+        </h3>
+
+        <div class="video-metadata">
+          <a href="#" class="channel-name">Pokémon BR</a>
+          <span class="views-time">2,3 mi visualizações · há 1 dia</span>
+        </div>
+      </div>
+      <button class="more-options">
+        <i class="fa-solid fa-ellipsis-vertical"></i>
+      </button>
+    </div>
+  </article>
+
+  <article class="video-card">
+    <a href="#" class="thumbnail-link">
+      <img src="./imgs/banner7.png" alt="Vídeo Pokémon 4">
+      <span class="video-duration">21:03</span>
+    </a>
+
+    <div class="card-content">
+      <a href="#" class="channel-avatar">
+        <img src="./imgs/perfil.png" alt="Perfil Pokémon Trainer" class="perfil">
+      </a>
+
+      <div class="card-details">
+        <h3 class="video-title">
+          <a href="#">Pokémon 4: Mistério na Torre Pokémon</a>
+        </h3>
+
+        <div class="video-metadata">
+          <a href="#" class="channel-name">Pokémon BR</a>
+          <span class="views-time">1,5 mi visualizações · há 2 dias</span>
+        </div>
+      </div>
+      <button class="more-options">
+        <i class="fa-solid fa-ellipsis-vertical"></i>
+      </button>
+    </div>
+  </article>
+
+  <article class="video-card">
+    <a href="#" class="thumbnail-link">
+      <img src="./imgs/banner7.png" alt="Vídeo Pokémon 5">
+      <span class="video-duration">19:22</span>
+    </a>
+
+    <div class="card-content">
+      <a href="#" class="channel-avatar">
+        <img src="./imgs/perfil.png" alt="Perfil Pokémon Trainer" class="perfil">
+      </a>
+
+      <div class="card-details">
+        <h3 class="video-title">
+          <a href="#">Pokémon 5: A Batalha de Vermilion</a>
+        </h3>
+
+        <div class="video-metadata">
+          <a href="#" class="channel-name">Pokémon BR</a>
+          <span class="views-time">223 mil visualizações · há 3 horas</span>
+        </div>
+      </div>
+      <button class="more-options">
+        <i class="fa-solid fa-ellipsis-vertical"></i>
+      </button>
+    </div>
+  </article>
+
+  <article class="video-card mix-card">
+    <a href="#" class="thumbnail-link">
+      <img src="./imgs/banner4.png" alt="Playlist de vídeos Pokémon">
+      <span class="mix-overlay">
+        <i class="fa-solid fa-shuffle"></i>Mix
+      </span>
+    </a>
+
+    <div class="card-content">
+      <div class="card-details">
+        <h3 class="video-title">
+          <a href="#">Mix de episódios: Pokémon A Série Original</a>
+        </h3>
+
+        <div class="metadata">
+          <span class="channel-name">Pokémon BR</span>
+          <span class="views-time"> · Atualizado há 1 mês</span>
+        </div>
+      </div>
+      <button class="more-options">
+        <i class="fa-solid fa-ellipsis-vertical"></i>
+      </button>
+    </div>
+  </article>
+</section>
+
+
+    </body>
+</html>
